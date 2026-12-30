@@ -1,5 +1,7 @@
 # Dynamic selection, scaling and execution frequency
 
+**Scope clarification:** v0.2 [position management](../research/execution-v2/position-management.md) isolates execution-state variables; D01's directional regime and D02 structure/momentum indicators are legacy hybrid hypotheses, excluded from the strict baseline. Only immutable externally supplied targets or instructions may constrain execution.
+
 The aim is to learn *when* 2R vs 3R is warranted instead of tuning retrospectively. Start simple; every action uses only closed data available before decision.
 
 ## D01: entry-time target selector
