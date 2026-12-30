@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "0.2.0",
+  "status": "research-only",
+  "scope": "execution-only, frozen externally supplied parent intent and initial fills",
+  "liveTrading": false,
+  "orderMechanics": [
+    "O01",
+    "O02",
+    "O03",
+    "O04",
+    "O05",
+    "O06",
+    "O07",
+    "O08",
+    "O09",
+    "O10",
+    "O11",
+    "O12"
+  ],
+  "scheduling": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13"
+  ],
+  "positionManagement": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P18",
+    "P19",
+    "P20"
+  ],
+  "dynamic": [
+    "D-E1",
+    "D-E2"
+  ],
+  "parameters": {
+    "fixedR": [
+      0.5,
+      1,
+      1.5,
+      2,
+      2.5,
+      3,
+      4,
+      5
+    ],
+    "breakEvenActivationR": [
+      0.5,
+      1,
+      1.5,
+      2
+    ],
+    "trailWidthR": [
+      0.5,
+      1,
+      1.5
+    ],
+    "addThresholdsR": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "maxAdds": 2,
+    "scaleRiskFractions": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "participationPct": [
+      5,
+      10,
+      20
+    ],
+    "latencyMs": [
+      0,
+      25,
+      100,
+      500
+    ],
+    "maxExitPolicyTypeChanges": 1
+  },
+  "dataTiers": [
+    "F0:OHLC bounds",
+    "F1:trades and L1",
+    "F2:market-by-price depth/prints",
+    "F3:market-by-order and matching rules"
+  ],
+  "evaluationTracks": [
+    "fixed-parent-order",
+    "fixed-initial-position",
+    "fixed-external-signal"
+  ],
+  "disallowedInStrictBaseline": [
+    "direction prediction",
+    "strategy signal filters",
+    "future price data",
+    "unbounded averaging down",
+    "live routing",
+    "strategy-specific OTE/pattern triggers"
+  ],
+  "references": [
+    "order-mechanics.md",
+    "scheduling.md",
+    "position-management.md",
+    "fill-models.md",
+    "transaction-cost-analysis.md",
+    "venue-adapters.md",
+    "experiments.md",
+    "sources.md"
+  ]
+}
