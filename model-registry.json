@@ -1,0 +1,121 @@
+{
+  "version": "0.1.0",
+  "status": "research-specification-only",
+  "liveTrading": false,
+  "entry": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09"
+  ],
+  "exit": [
+    {
+      "id": "X01",
+      "targetR": 1
+    },
+    {
+      "id": "X02",
+      "targetR": 1.5
+    },
+    {
+      "id": "X03",
+      "targetR": 2
+    },
+    {
+      "id": "X04",
+      "targetR": 3
+    },
+    {
+      "id": "X05",
+      "targetR": 5
+    },
+    {
+      "id": "X06",
+      "kind": "structural"
+    },
+    {
+      "id": "X07",
+      "kind": "partial",
+      "fractions": [
+        0.5,
+        0.25,
+        0.25
+      ],
+      "targetsR": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "X08",
+      "kind": "break-even",
+      "activationR": 1
+    },
+    {
+      "id": "X09",
+      "kind": "atr-trail",
+      "activationR": 1,
+      "atrPeriod": 14,
+      "atrMultiplier": 2
+    },
+    {
+      "id": "X10",
+      "kind": "structure-trail"
+    },
+    {
+      "id": "X11",
+      "kind": "time",
+      "maxBars": 20
+    },
+    {
+      "id": "X12",
+      "kind": "momentum-decay"
+    },
+    {
+      "id": "X13",
+      "kind": "hybrid"
+    },
+    {
+      "id": "X14",
+      "kind": "dynamic-selector"
+    },
+    {
+      "id": "X15",
+      "kind": "portfolio-risk-overlay"
+    }
+  ],
+  "dynamic": {
+    "featureBars": 20,
+    "rangeEfficiencyMax": 0.25,
+    "trendEfficiencyMin": 0.55,
+    "targetsR": [
+      2,
+      3
+    ],
+    "maximumAdds": 2,
+    "exampleAddThresholdsR": [
+      2,
+      3
+    ],
+    "riskFractions": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "maxExitTypeChanges": 1
+  },
+  "execution": {
+    "nextEventOnly": true,
+    "barAmbiguity": "stop-first-conservative",
+    "oneParentPerInstrumentSession": true,
+    "protectiveStopRequired": true,
+    "allowStopWiden": false
+  },
+  "notes": "Proposed starting parameters; all models unimplemented and unvalidated."
+}
