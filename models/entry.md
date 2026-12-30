@@ -1,5 +1,7 @@
 # Entry policies v0.1
 
+**Scope clarification:** v0.2 [order execution and scheduling](../research/execution-v2/scheduling.md) is the strict execution-only catalog. E02/E03/E05/E07 involve pattern/confirmation logic and are excluded from that baseline unless the upstream trigger is fixed and externally supplied. No signal generation should occur in execution research.
+
 All are lab proposals. A strategy must supply an immutable opportunity/event time, direction, structural invalidation, optional level/zone, expiry and what confirmations can be observed. Entries execute on later eligible quotes or conservative next-bar open, never at a historical low/high retroactively. Opposite is symmetric; price rounding and costs per instrument.
 
 | ID | Trigger | Reject/expiry | Compare |
